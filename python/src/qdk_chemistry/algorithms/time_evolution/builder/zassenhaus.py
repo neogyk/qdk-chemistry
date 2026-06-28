@@ -362,3 +362,11 @@ class Zassenhaus(TimeEvolutionBuilder):
     def type_name(self) -> str:
         """Return time_evolution_builder as the algorithm type name."""
         return "time_evolution_builder"
+
+
+if __name__ == "__main__":
+    #Define Hamiltonian
+
+    #Run the evolution 
+
+    #Compare and test it with the inverse formula;
